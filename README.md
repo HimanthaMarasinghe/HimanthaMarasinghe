@@ -17,7 +17,7 @@
 [<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="himantha-marasinghe" height="30" width="30" />](https://stackoverflow.com/users/23225423/himantha-marasinghe)&nbsp; 👈 Find me on Stackoverflow &nbsp; ![Static Badge](https://img.shields.io/badge/Reputation-200+-orange?style=social)
 
 
-[<img align="center" src="https://res.cloudinary.com/dtimdnbve/image/upload/w_30,h_30,c_scale/v1758619745/favicon_s6ob4z.png" alt="himantha-marasinghe" height="30" width="30" />](https://www.himantha.me/)&nbsp; 👈 Check out my Portfolio
+[<img align="center" src="https://res.cloudinary.com/dtimdnbve/image/upload/w_30,h_30,c_scale/v1758619745/favicon_s6ob4z.png" alt="himantha-marasinghe" height="30" width="30" />](https://portfolio-delta-flame-87.vercel.app/)&nbsp; 👈 Check out my Portfolio
 
 ---
 
